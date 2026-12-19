@@ -131,3 +131,20 @@ section.resume-section .resume-section-content { width: 100%; }
 @media (prefers-reduced-motion: reduce) {
     .tile, .comp-card, .social-icons .social-icon { transition: none; }
 }
+
+/* ---------- Pages Projets : statut, technologies, fiches de détail ---------- */
+.status-badge { font-size: .85rem; }
+.status-done { background: #2f6f3e; }      /* Terminé */
+.status-online { background: var(--c-primary-dark); } /* En ligne */
+.status-dev { background: #8a4b08; }       /* En développement */
+.status-idea { background: #5a5f6b; }      /* En conception */
+/* Liste de technologies affichée en petites étiquettes */
+.tech-list { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+.tech-list li { background: var(--bs-tertiary-bg); border: 1px solid var(--bs-border-color); border-radius: 2rem; padding: .1rem .7rem; font-size: .85rem; }
+.project-card .card-img-top { border-radius: 1rem 1rem 0 0; height: auto; }
+.project-detail { max-width: 52rem; }
+.detail-block { margin-bottom: 2rem; }
+.detail-block h2 { color: var(--c-primary); }
+[data-bs-theme="dark"] .detail-block h2 { color: #5fd3d5; }
+/* Évite qu'un nom long (comme shanksservices.fr) dépasse de l'écran sur mobile */
+.project-detail h1 { overflow-wrap: anywhere; }
