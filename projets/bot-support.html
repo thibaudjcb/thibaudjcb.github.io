@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr" data-bs-theme="light">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Bot Discord de support qui répond aux tickets avec l'API Claude.">
+    <meta name="author" content="Thibaud Jacob">
+    <title>Bot Discord de support avec IA | Thibaud Jacob</title>
+    <link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Saira+Extra+Condensed:wght@500;700&amp;family=Mulish:ital,wght@0,400;0,800;1,400&amp;display=swap" rel="stylesheet">
+    <link href="../css/style.css" rel="stylesheet">
+</head>
+<body>
+    <a class="visually-hidden-focusable skip-link" href="#contenu">Aller au contenu</a>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="sideNav" aria-label="Menu principal">
+        <a class="navbar-brand" href="../index.html">
+            <span class="d-block d-lg-none brand-text">Thibaud Jacob</span>
+            <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="../img/profil.svg" alt="Photo de Thibaud Jacob" width="160" height="160"></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Ouvrir le menu"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+            <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="../index.html"><i class="bi bi-house-door me-2"></i>Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../cv.html"><i class="bi bi-file-person me-2"></i>CV</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../portfolio.html"><i class="bi bi-briefcase me-2"></i>Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="../projets.html"><i class="bi bi-kanban me-2"></i>Projets</a></li>
+            </ul>
+            <button class="btn btn-sm theme-toggle mt-lg-4 ms-3 ms-lg-0 mb-2" type="button" id="themeToggle" aria-label="Basculer entre thème clair et sombre"><i class="bi bi-moon-stars-fill"></i> <span>Thème sombre</span></button>
+        </div>
+    </nav>
+    <div class="page-wrap">
+        <main id="contenu">
+            <section class="resume-section">
+                <div class="resume-section-content project-detail">
+                    <nav aria-label="Fil d'Ariane"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../projets.html">Projets</a></li><li class="breadcrumb-item active" aria-current="page">Bot Discord de support avec IA</li></ol></nav>
+                    <p class="kicker mb-1">Projet personnel</p>
+                    <h1 class="h2 mb-3">Bot Discord de support avec IA</h1>
+                    <p class="mb-4"><span class="badge status-badge status-online">En ligne</span></p>
+                    <ul class="tech-list mb-4" aria-label="Technologies"><li>TypeScript</li><li>Node.js</li><li>discord.js</li><li>API Claude (Anthropic)</li></ul>
+                    <section class="detail-block">
+                        <h2 class="h4">Le projet en une phrase</h2>
+                        <p>C'est un bot Discord qui répond aux tickets de support de mes clients grâce à une IA, puis me passe la main.</p>
+                    </section>
+                    <section class="detail-block">
+                        <h2 class="h4">Ce qu'il fait</h2>
+                        <ul><li>Il répond dans les tickets, des salons privés ouverts par un client pour poser une question.</li><li>Il s'appuie sur des fiches de connaissances écrites par moi, une par sujet, choisies selon la catégorie du ticket.</li><li>Il s'arrête après 6 réponses dans un même ticket et me passe la main.</li><li>À ce moment-là, il m'envoie un résumé de la demande pour que je n'aie pas à tout relire.</li><li>Il gère aussi les tickets, les rendez-vous et d'autres commandes du serveur.</li></ul>
+                    </section>
+                    <section class="detail-block">
+                        <h2 class="h4">Comment il fonctionne</h2>
+                        <p>Le bot est écrit en <strong>TypeScript</strong> (du JavaScript avec des types) et tourne avec <strong>Node.js</strong> et la bibliothèque <strong>discord.js</strong>. Les réponses sont générées par l'<strong>API Claude d'Anthropic</strong>.</p><p><strong>Le choix le plus important concerne la sécurité :</strong> le bot ne lit que les fiches de connaissances, jamais le code de mes projets ni les fichiers de configuration. Avant d'envoyer une fiche à l'IA, il vérifie qu'elle ne contient rien qui ressemble à un secret (un jeton d'accès ou une clé, par exemple). Si c'est le cas, la fiche est bloquée.</p>
+                    </section>
+                    <section class="detail-block">
+                        <h2 class="h4">Compétences mobilisées</h2>
+                        <ul><li><strong>Programmer</strong> : application TypeScript connectée à deux API (Discord et Claude).</li><li><strong>Administrer</strong> : faire tourner un service en continu et protéger les données confidentielles.</li></ul>
+                    </section>
+                    <section class="detail-block">
+                        <h2 class="h4">État actuel</h2>
+                        <p>Une version plus ancienne du bot est en service sur mon serveur Discord. Les fonctionnalités décrites ici sont celles de la dernière version de mon code.</p>
+                    </section>
+
+                    <a class="btn btn-outline-primary mt-2" href="../projets.html"><i class="bi bi-arrow-left"></i> Retour aux projets</a>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <div class="container-fluid px-3 px-lg-5 py-4 d-flex flex-column flex-md-row justify-content-between gap-2">
+                <p class="mb-0">&copy; 2026-2027 Thibaud Jacob · BUT Réseaux et Télécommunications, IUT de Béthune</p>
+                <p class="mb-0"><a href="../mentions-legales.html">Mentions légales et crédits</a></p>
+            </div>
+        </footer>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="../js/script.js"></script>
+</body>
+</html>

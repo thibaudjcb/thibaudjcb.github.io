@@ -37,24 +37,112 @@
             <section class="resume-section">
                 <div class="resume-section-content">
                     <h1 class="h2 mb-1">Mes <span class="text-primary">projets</span></h1>
-                    <p class="subheading mb-5">Réalisations personnelles et universitaires</p>
-                    <div class="row g-4">
+                    <p class="subheading mb-4">Réalisations personnelles et universitaires</p>
+                    <p class="lead mb-5">Voici les projets que je mène à côté de mes études, autour de mon activité d'optimisation de PC, puis ceux que j'ai réalisés à l'IUT. Chaque carte indique les technologies utilisées et l'état du projet.</p>
+                    <h2 class="section-title h3">Projets personnels</h2>
+                    <div class="row g-4 mb-5">
                         <div class="col-12 col-md-6 col-xl-4">
                             <article class="card project-card h-100">
-                                <div class="card-body">
-                                    <span class="badge sae-badge mb-2">Projet universitaire</span>
-                                    <h2 class="h4 card-title">Ce site Web</h2>
-                                    <p class="card-text">Site personnel responsive adapté d'un template Bootstrap et hébergé sur GitHub Pages.</p>
-                                    <a href="https://github.com/thibaudjcb/thibaudjcb.github.io" class="card-link"><i class="bi bi-github"></i> Code source</a>
+                                <img class="card-img-top" src="img/projets/shanksservices-methode.jpg" alt="Les trois étapes de la méthode ShanksServices : audit, optimisation, validation" width="1024" height="216" loading="lazy">
+                                <div class="card-body d-flex flex-column">
+                                    <p class="mb-2"><span class="badge status-badge status-online">En ligne</span></p>
+                                    <h3 class="h4 card-title">ShanksServices</h3>
+                                    <p class="card-text">Mon activité indépendante d'optimisation de PC sous Windows, et le fil conducteur de mes projets personnels.</p>
+                                    <ul class="tech-list mb-3" aria-label="Technologies"><li>Windows</li><li>BIOS</li><li>Réseau</li></ul>
+                                    <a class="btn btn-primary mt-auto align-self-start" href="projets/shanksservices.html">Voir le détail <i class="bi bi-arrow-right"></i></a>
                                 </div>
                             </article>
                         </div>
                         <div class="col-12 col-md-6 col-xl-4">
                             <article class="card project-card h-100">
-                                <div class="card-body">
-                                    <span class="badge sae-badge mb-2">Projet personnel</span>
-                                    <h2 class="h4 card-title">Utilitaires d'optimisation système</h2>
-                                    <p class="card-text">Outils développés en C++ et en C# dans le cadre de mon activité d'auto-entrepreneur : automatisation de réglages Windows, réduction de la latence, système de licences et de protection.</p>
+                                <img class="card-img-top" src="img/projets/shanksservices-site-accueil.jpg" alt="Page d'accueil du site shanksservices.fr" width="1024" height="464" loading="lazy">
+                                <div class="card-body d-flex flex-column">
+                                    <p class="mb-2"><span class="badge status-badge status-online">En ligne</span></p>
+                                    <h3 class="h4 card-title">Site web shanksservices.fr</h3>
+                                    <p class="card-text">Le site de mon activité : présentation de la méthode, FAQ, options avec total en direct et connexion par Discord.</p>
+                                    <ul class="tech-list mb-3" aria-label="Technologies"><li>PHP</li><li>MySQL</li><li>Tailwind CSS</li></ul>
+                                    <a class="btn btn-primary mt-auto align-self-start" href="projets/site-shanksservices.html">Voir le détail <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-12 col-md-6 col-xl-4">
+                            <article class="card project-card h-100">
+                                <div class="card-body d-flex flex-column">
+                                    <p class="mb-2"><span class="badge status-badge status-dev">En développement</span></p>
+                                    <h3 class="h4 card-title">ShanksOS Installer</h3>
+                                    <p class="card-text">Application Windows qui applique ma configuration système à partir d'un playbook signé.</p>
+                                    <ul class="tech-list mb-3" aria-label="Technologies"><li>C++20</li><li>WinUI 3</li><li>libsodium</li></ul>
+                                    <a class="btn btn-primary mt-auto align-self-start" href="projets/shanksos-installer.html">Voir le détail <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-12 col-md-6 col-xl-4">
+                            <article class="card project-card h-100">
+                                <div class="card-body d-flex flex-column">
+                                    <p class="mb-2"><span class="badge status-badge status-dev">En développement</span></p>
+                                    <h3 class="h4 card-title">ShanksOS Toolkit</h3>
+                                    <p class="card-text">Application Windows qui regroupe des réglages avancés du BIOS, de la carte graphique et du système.</p>
+                                    <ul class="tech-list mb-3" aria-label="Technologies"><li>C++</li><li>WinUI 3</li><li>SCEWIN</li><li>NvAPI</li></ul>
+                                    <a class="btn btn-primary mt-auto align-self-start" href="projets/shanksos-toolkit.html">Voir le détail <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-12 col-md-6 col-xl-4">
+                            <article class="card project-card h-100">
+                                <div class="card-body d-flex flex-column">
+                                    <p class="mb-2"><span class="badge status-badge status-online">En ligne</span></p>
+                                    <h3 class="h4 card-title">Bot Discord de support avec IA</h3>
+                                    <p class="card-text">Bot qui répond aux tickets de support à partir de fiches de connaissances, puis me passe la main.</p>
+                                    <ul class="tech-list mb-3" aria-label="Technologies"><li>TypeScript</li><li>discord.js</li><li>API Claude</li></ul>
+                                    <a class="btn btn-primary mt-auto align-self-start" href="projets/bot-support.html">Voir le détail <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-12 col-md-6 col-xl-4">
+                            <article class="card project-card h-100">
+                                <div class="card-body d-flex flex-column">
+                                    <p class="mb-2"><span class="badge status-badge status-idea">En conception</span></p>
+                                    <h3 class="h4 card-title">Deuxième cerveau</h3>
+                                    <p class="card-text">Projet d'assistant personnel pour organiser ma semaine, relié à mon agenda.</p>
+                                    <ul class="tech-list mb-3" aria-label="Technologies"><li>Telegram</li><li>Google Agenda</li><li>API Claude</li></ul>
+                                    <a class="btn btn-primary mt-auto align-self-start" href="projets/deuxieme-cerveau.html">Voir le détail <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    <h2 class="section-title h3">Projets de l'IUT</h2>
+                    <div class="row g-4">
+                        <div class="col-12 col-md-6 col-xl-4">
+                            <article class="card project-card h-100">
+                                <div class="card-body d-flex flex-column">
+                                    <p class="mb-2"><span class="badge status-badge status-done">Terminé</span></p>
+                                    <h3 class="h4 card-title">SAÉ 1.01 : le TPM</h3>
+                                    <p class="card-text">Présentation orale en binôme sur le TPM, la puce de sécurité des ordinateurs, et son lien avec Secure Boot.</p>
+                                    <ul class="tech-list mb-3" aria-label="Technologies"><li>Cybersécurité</li><li>TPM</li></ul>
+                                    <a class="btn btn-primary mt-auto align-self-start" href="projets/sae101-tpm.html">Voir le détail <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-12 col-md-6 col-xl-4">
+                            <article class="card project-card h-100">
+                                <div class="card-body d-flex flex-column">
+                                    <p class="mb-2"><span class="badge status-badge status-done">Terminé</span></p>
+                                    <h3 class="h4 card-title">SAÉ 1.03 : câble Cat. 6</h3>
+                                    <p class="card-text">Modélisation et simulation en binôme d'un câble Ethernet catégorie 6, pour comprendre ce qui limite le débit.</p>
+                                    <ul class="tech-list mb-3" aria-label="Technologies"><li>LTspice</li><li>Simulink</li></ul>
+                                    <a class="btn btn-primary mt-auto align-self-start" href="projets/sae103-cable-cat6.html">Voir le détail <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-12 col-md-6 col-xl-4">
+                            <article class="card project-card h-100">
+                                <div class="card-body d-flex flex-column">
+                                    <p class="mb-2"><span class="badge status-badge status-online">En ligne</span></p>
+                                    <h3 class="h4 card-title">Ce site Web</h3>
+                                    <p class="card-text">Site personnel responsive adapté d'un template Bootstrap et hébergé sur GitHub Pages.</p>
+                                    <ul class="tech-list mb-3" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>Bootstrap</li></ul>
+                                    <a class="btn btn-primary mt-auto align-self-start" href="traces/programmer.html">Voir le détail <i class="bi bi-arrow-right"></i></a>
+                                    <a href="https://github.com/thibaudjcb/thibaudjcb.github.io" class="card-link mt-2"><i class="bi bi-github"></i> Code source</a>
                                 </div>
                             </article>
                         </div>
